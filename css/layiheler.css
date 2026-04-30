@@ -1,0 +1,578 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  list-style-type: none;
+  outline: none;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: calc(8px + 1vw);
+}
+
+body {
+  max-width: 1440px;
+}
+
+.center-container {
+  width: 90%;
+  margin: auto;
+}
+
+header .top-header {
+  /*   background: url("../assets/images/banner-bg.png") no-repeat center; */
+  background-color: #016b38;
+  padding: 10px 0;
+}
+
+header .top-header-content {
+  max-height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #ffffff;
+}
+
+header .top-header .contacts {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 70px;
+}
+
+header .top-header .contacts .phone,
+header .top-header .contacts .email,
+header .top-header .contacts .location {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+header .top-header .contacts .phone p,
+header .top-header .contacts .email p,
+header .top-header .contacts .location p {
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 0.6rem;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+header .top-header .social {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+header .navbar {
+  padding: 10px 0;
+}
+
+header .navbar .navbar-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header .navbar .navbar-content nav ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  margin-top: 30px;
+}
+
+header .navbar .navbar-content nav ul li {
+  list-style-type: disc;
+  padding-bottom: 30px;
+  position: relative;
+}
+
+header .navbar .navbar-content nav ul li a {
+  color: #5e5e5e;
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 0.7rem;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+header .navbar .navbar-content nav ul li::before {
+  content: "";
+  width: 0%;
+  height: 5px;
+  background-color: #b08968;
+  border-radius: 12px;
+  position: absolute;
+  top: 30px;
+  right: 40%;
+  transition: all 0.2s;
+}
+
+header .navbar .navbar-content nav ul li::after {
+  content: "";
+  width: 0%;
+  height: 5px;
+  background-color: #b08968;
+  border-radius: 12px;
+  position: absolute;
+  top: 30px;
+  left: 50%;
+  transition: all 0.2s;
+}
+
+header .navbar .navbar-content nav ul li:hover:before {
+  width: 100%;
+}
+header .navbar .navbar-content nav ul li:hover:after {
+  width: 100%;
+}
+
+header .navbar .navbar-content nav ul li a:hover {
+  color: #b08968;
+}
+
+header .navbar .navbar-content .media-navbar {
+  display: none;
+  width: 40px;
+  height: 40px;
+}
+
+.media-navbar img {
+  width: 100%;
+  height: 100%;
+}
+
+header .hero {
+  background:
+    linear-gradient(#0a4227af),
+    url("../assets/images/hero-bg2.svg") no-repeat center;
+}
+
+header .hero-content {
+  padding: 130px 60px 40px 0;
+}
+
+header .hero-content h1 {
+  font-family: Roboto;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 1.7rem;
+  color: #ffffff;
+  line-height: 100%;
+  letter-spacing: 0%;
+  border-left: 4px solid #b08968;
+  padding-left: 1rem;
+  margin-bottom: 30px;
+}
+
+header .hero-content p,
+header .hero-content .witer {
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 0.7rem;
+  color: #ffffffa9;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+header .hero-content .whiter {
+  color: #ffffff;
+}
+
+main .layiheler-section {
+  padding: 70px 0;
+}
+
+main .layiheler-section .layiheler-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+main .layiheler-section .layiheler-navbar a {
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 0.7rem;
+  color: #5e5e5e;
+  line-height: 28px;
+  letter-spacing: 0%;
+  position: relative;
+  padding: 15px;
+}
+
+main .layiheler-section .layiheler-navbar a::after {
+  content: "";
+  width: 0;
+  height: 3px;
+  background-color: #016b38;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  transition: all 0.3s;
+}
+
+main .layiheler-section .layiheler-navbar a:hover {
+  color: #016b38;
+  background-color: #f1f1f1;
+}
+
+main .layiheler-section .layiheler-navbar a:hover::after {
+  width: 100%;
+}
+
+main .layiheler-section .layiheler-boxes {
+  margin: 40px 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(4, 295px);
+  row-gap: 30px;
+  column-gap: 20px;
+}
+
+main .box1,
+main .box2,
+main .box3,
+main .box4 {
+  background:
+    linear-gradient(360deg, #000000 0%, rgba(0, 0, 0, 0) 100%),
+    url("../assets/images/layihe-card1.svg") no-repeat center;
+}
+
+main .box1:hover,
+main .box2:hover,
+main .box3:hover,
+main .box4:hover {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.6)),
+    url("../assets/images/layihe-card1.svg") no-repeat center;
+}
+
+main .box5,
+main .box6,
+main .box7,
+main .box8 {
+  background:
+    linear-gradient(360deg, #000000 0%, rgba(0, 0, 0, 0) 100%),
+    url("../assets/images/layihe-card2.svg") no-repeat center;
+}
+
+main .box5:hover,
+main .box6:hover,
+main .box7:hover,
+main .box8:hover {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.6)),
+    url("../assets/images/layihe-card2.svg") no-repeat center;
+}
+
+main .box9,
+main .box10,
+main .box11,
+main .box12 {
+  background:
+    linear-gradient(360deg, #000000 0%, rgba(0, 0, 0, 0) 100%),
+    url("../assets/images/layihe-card3.svg") no-repeat center;
+}
+
+main .box9:hover,
+main .box10:hover,
+main .box11:hover,
+main .box12:hover {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.6)),
+    url("../assets/images/layihe-card3.svg") no-repeat center;
+}
+
+main .box13,
+main .box14,
+main .box15,
+main .box16 {
+  background:
+    linear-gradient(360deg, #000000 0%, rgba(0, 0, 0, 0) 100%),
+    url("../assets/images/layihe-card4.svg") no-repeat center;
+}
+
+main .box13:hover,
+main .box14:hover,
+main .box15:hover,
+main .box16:hover {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.6)),
+    url("../assets/images/layihe-card4.svg") no-repeat center;
+}
+
+main .box {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 15px 20px;
+  transition: all 0.3s;
+}
+
+main .box:hover {
+  transform: scale(1.05);
+}
+
+main .box .box-text p {
+  font-family: Roboto;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 0.7rem;
+  color: #ffffff;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+main .box .box-text a {
+  font-family: Roboto;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 0.6rem;
+  color: #b08968;
+  line-height: 100%;
+  letter-spacing: 0%;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s;
+}
+
+main .box:hover a {
+  opacity: 1;
+  visibility: visible;
+}
+
+footer {
+  background-color: #006534;
+  padding: 67px 0 36px 0;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.footer-content .cols {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 160px;
+}
+
+.footer-content .cols .first-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  max-width: 310px;
+}
+
+.footer-content .cols .first-col p {
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 0.6rem;
+  color: #fff;
+  line-height: 20px;
+  letter-spacing: 0%;
+}
+
+.footer-content .cols .first-col .social {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-content .cols .second-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 20px;
+  max-height: 270px;
+  min-height: 250px;
+}
+
+.footer-content .cols .second-col h4 {
+  font-family: Roboto;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 1rem;
+  color: #fff;
+  line-height: 32px;
+  letter-spacing: 0%;
+}
+
+.footer-content .cols .second-col .sides {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+.footer-content .cols .second-col .sides .left-side,
+.right-side {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+
+.right-side {
+  justify-content: flex-start;
+}
+
+.footer-content .cols .second-col .sides a {
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 0.7rem;
+  color: #fff;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.footer-content .cols .third-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 30px;
+}
+
+.footer-content .cols .third-col h4 {
+  font-family: Roboto;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 1rem;
+  color: #fff;
+  line-height: 32px;
+  letter-spacing: 0%;
+}
+
+.footer-content .cols .third-col .boxes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  width: 270px;
+}
+
+.footer-content .cols .third-col .boxes .box {
+  width: 80px;
+  height: 80px;
+}
+
+.third-col .box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.footest-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footest-content .copyright,
+.madeby {
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 0.6rem;
+  color: #fff;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+@media (max-width: 1200px) {
+  header .navbar .navbar-content nav ul {
+    gap: 50px;
+  }
+  main .emekdaslar-section .emekdaslar-content .emekdaslar-cards {
+    gap: 10px;
+  }
+  main .layiheler-section .layiheler-boxes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(6, 295px);
+  }
+}
+
+@media (max-width: 950px) {
+  header .top-header .contacts {
+    gap: 30px;
+  }
+  header .navbar .navbar-content nav ul {
+    gap: 30px;
+  }
+  header .navbar .navbar-content nav ul li {
+    list-style-type: none;
+  }
+
+  main .layiheler-section .layiheler-navbar {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  main .layihe-section {
+    height: 1000px;
+  }
+
+  header .navbar .navbar-content nav {
+    display: none;
+  }
+
+  header .navbar .navbar-content .media-navbar {
+    display: flex;
+  }
+
+  main .layiheler-section .layiheler-boxes {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(8, 295px);
+  }
+
+  main .layiheler-section .layiheler-navbar a {
+    font-size: 0.5rem;
+  }
+}
+
+@media (max-width: 1045px) {
+  .footer-content .cols {
+    gap: 80px;
+  }
+}
+@media (max-width: 850px) {
+  .footer-content .cols {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+  }
+
+  .footer-content .cols .second-col {
+    align-items: center;
+  }
+
+  .footer-content .cols .third-col {
+    align-items: center;
+  }
+}

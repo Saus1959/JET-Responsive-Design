@@ -1,0 +1,585 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  list-style-type: none;
+  outline: none;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: calc(8px + 1vw);
+}
+
+body {
+  max-width: 1440px;
+}
+
+.center-container {
+  width: 90%;
+  margin: auto;
+}
+
+header .top-header {
+  /*   background: url("../assets/images/banner-bg.png") no-repeat center; */
+  background-color: #016b38;
+  padding: 10px 0;
+}
+
+header .top-header-content {
+  max-height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #ffffff;
+}
+
+header .top-header .contacts {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 70px;
+}
+
+header .top-header .contacts .phone,
+header .top-header .contacts .email,
+header .top-header .contacts .location {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+header .top-header .contacts .phone p,
+header .top-header .contacts .email p,
+header .top-header .contacts .location p {
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 0.6rem;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+header .top-header .social {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+header .navbar {
+  padding: 10px 0;
+}
+
+header .navbar .navbar-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header .navbar .navbar-content nav ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  margin-top: 30px;
+}
+
+header .navbar .navbar-content nav ul li {
+  list-style-type: disc;
+  padding-bottom: 30px;
+  position: relative;
+}
+
+header .navbar .navbar-content nav ul li a {
+  color: #5e5e5e;
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 0.7rem;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+header .navbar .navbar-content nav ul li::before {
+  content: "";
+  width: 0%;
+  height: 5px;
+  background-color: #b08968;
+  border-radius: 12px;
+  position: absolute;
+  top: 30px;
+  right: 40%;
+  transition: all 0.2s;
+}
+
+header .navbar .navbar-content nav ul li::after {
+  content: "";
+  width: 0%;
+  height: 5px;
+  background-color: #b08968;
+  border-radius: 12px;
+  position: absolute;
+  top: 30px;
+  left: 50%;
+  transition: all 0.2s;
+}
+
+header .navbar .navbar-content nav ul li:hover:before {
+  width: 100%;
+}
+header .navbar .navbar-content nav ul li:hover:after {
+  width: 100%;
+}
+
+header .navbar .navbar-content nav ul li a:hover {
+  color: #b08968;
+}
+
+header .navbar .navbar-content .media-navbar {
+  display: none;
+  width: 40px;
+  height: 40px;
+}
+
+.media-navbar img {
+  width: 100%;
+  height: 100%;
+}
+
+header .hero {
+  background:
+    linear-gradient(#0a4227af),
+    url("../assets/images/hero-bg2.svg") no-repeat center;
+}
+
+header .hero-content {
+  padding: 130px 60px 40px 0;
+}
+
+header .hero-content h1 {
+  font-family: Roboto;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 1.7rem;
+  color: #ffffff;
+  line-height: 100%;
+  letter-spacing: 0%;
+  border-left: 4px solid #b08968;
+  padding-left: 1rem;
+  margin-bottom: 30px;
+}
+
+header .hero-content p,
+header .hero-content .witer {
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 0.7rem;
+  color: #ffffffa9;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+header .hero-content .whiter {
+  color: #ffffff;
+}
+
+main .about-section {
+  padding: 70px 0;
+  margin: 50px 0;
+}
+
+main .about-section .about-section-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 100px;
+}
+
+main .about-section .top-side,
+.bottom-side {
+  background: url("../assets/images/about-bg.svg") no-repeat center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
+}
+
+main .about-section .about-section-content .about-img {
+  position: relative;
+}
+
+main .about-section .about-section-content .about-img .empty-squares {
+  width: 400px;
+  height: 280px;
+  border: 1px solid #016b38;
+  position: absolute;
+  z-index: 0;
+}
+
+main .about-section .about-section-content .about-img .sq1 {
+  top: -50px;
+  left: -40px;
+}
+
+main .about-section .about-section-content .about-img .sq2 {
+  bottom: -50px;
+  right: -20px;
+}
+
+main .about-section .about-section-content .construct-img {
+  width: 456px;
+  height: 354px;
+}
+
+main .about-section .about-section-content .construct-img img {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+main .about-section .about-section-content .text-part {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 40px;
+}
+
+main .about-section .about-section-content .text-part h2 {
+  font-family: Roboto;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 1.7rem;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #2b2b2b;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+main .about-section .about-section-content .text-part h2::after {
+  content: "";
+  width: 40%;
+  height: 3px;
+  background-color: #b08968;
+  position: absolute;
+  bottom: -15px;
+  left: 0;
+}
+
+main .about-section .about-section-content .text-part p {
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 0.7rem;
+  color: #5e5e5e;
+  line-height: 28px;
+  letter-spacing: 0%;
+}
+
+main .emekdaslar-section {
+  padding: 70px 0;
+  background-color: #929191;
+}
+
+main .emekdaslar-section h2 {
+  font-family: Roboto;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 1.7rem;
+  text-align: center;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+main .emekdaslar-section .emekdaslar-content .emekdaslar-cards {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 50px;
+  margin-top: 60px;
+}
+
+main .emekdaslar-section .emekdaslar-content .emekdaslar-cards .card {
+  width: calc((100% / 3) - 110px);
+  height: 380px;
+  transition: all 0.3s;
+  position: relative;
+}
+
+main .emekdaslar-section .emekdaslar-content .emekdaslar-cards .card:hover {
+  transform: translateY(-10px);
+  border-top: 3px solid #006534;
+}
+
+main
+  .emekdaslar-section
+  .emekdaslar-content
+  .emekdaslar-cards
+  .card
+  .description {
+  padding: 15px 0;
+  height: 100px;
+  width: 100%;
+  background-color: #006534;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  z-index: 1;
+}
+
+main .emekdaslar-section .emekdaslar-cards .description h4,
+main .emekdaslar-section .emekdaslar-cards .description p {
+  font-family: Roboto;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 0.8rem;
+  color: #fff;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+main .emekdaslar-section .emekdaslar-cards .description p {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 0.6rem;
+}
+
+footer {
+  background-color: #006534;
+  padding: 67px 0 36px 0;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.footer-content .cols {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 160px;
+}
+
+.footer-content .cols .first-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  max-width: 310px;
+}
+
+.footer-content .cols .first-col p {
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 0.6rem;
+  color: #fff;
+  line-height: 20px;
+  letter-spacing: 0%;
+}
+
+.footer-content .cols .first-col .social {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-content .cols .second-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 20px;
+  max-height: 270px;
+  min-height: 250px;
+}
+
+.footer-content .cols .second-col h4 {
+  font-family: Roboto;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 1rem;
+  color: #fff;
+  line-height: 32px;
+  letter-spacing: 0%;
+}
+
+.footer-content .cols .second-col .sides {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+.footer-content .cols .second-col .sides .left-side,
+.right-side {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+
+.right-side {
+  justify-content: flex-start;
+}
+
+.footer-content .cols .second-col .sides a {
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 0.7rem;
+  color: #fff;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.footer-content .cols .third-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 30px;
+}
+
+.footer-content .cols .third-col h4 {
+  font-family: Roboto;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 1rem;
+  color: #fff;
+  line-height: 32px;
+  letter-spacing: 0%;
+}
+
+.footer-content .cols .third-col .boxes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  width: 270px;
+}
+
+.footer-content .cols .third-col .boxes .box {
+  width: 80px;
+  height: 80px;
+}
+
+.third-col .box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.footest-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footest-content .copyright,
+.madeby {
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 0.6rem;
+  color: #fff;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+@media (max-width: 1200px) {
+  header .navbar .navbar-content nav ul {
+    gap: 50px;
+  }
+  main .emekdaslar-section .emekdaslar-content .emekdaslar-cards {
+    gap: 10px;
+  }
+  main .emekdaslar-section .emekdaslar-content .emekdaslar-cards .card {
+    width: calc((100% / 2) - 90px);
+  }
+  main
+    .emekdaslar-section
+    .emekdaslar-content
+    .emekdaslar-cards
+    .card
+    .description {
+    width: 295px;
+  }
+}
+@media (max-width: 950px) {
+  header .top-header .contacts {
+    gap: 30px;
+  }
+  header .navbar .navbar-content nav ul {
+    gap: 30px;
+  }
+  header .navbar .navbar-content nav ul li {
+    list-style-type: none;
+  }
+
+  main .about-section .about-section-content .top-side,
+  .bottom-side {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+  }
+  main .about-section .about-section-content .construct-img {
+    width: 300px;
+    height: 250px;
+  }
+  main .about-section .about-section-content .sq1,
+  main .about-section .about-section-content .sq2 {
+    width: 300px;
+    height: 250px;
+  }
+  main .emekdaslar-section .emekdaslar-content .emekdaslar-cards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+  }
+}
+@media (max-width: 768px) {
+  main .layihe-section {
+    height: 1000px;
+  }
+
+  header .navbar .navbar-content nav {
+    display: none;
+  }
+
+  header .navbar .navbar-content .media-navbar {
+    display: flex;
+  }
+}
+
+@media (max-width: 1045px) {
+  .footer-content .cols {
+    gap: 80px;
+  }
+}
+@media (max-width: 850px) {
+  .footer-content .cols {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+  }
+}

@@ -886,6 +886,20 @@ footer {
   header .navbar .navbar-content nav ul {
     gap: 50px;
   }
+  main .emekdaslar-section .emekdaslar-content .emekdaslar-cards {
+    gap: 10px;
+  }
+  main .emekdaslar-section .emekdaslar-content .emekdaslar-cards .card {
+    width: calc((100% / 2) - 90px);
+  }
+  main
+    .emekdaslar-section
+    .emekdaslar-content
+    .emekdaslar-cards
+    .card
+    .description {
+    width: 295px;
+  }
 }
 @media (max-width: 950px) {
   header .top-header .contacts {
@@ -913,6 +927,13 @@ footer {
     width: 300px;
     height: 250px;
   }
+  main .emekdaslar-section .emekdaslar-content .emekdaslar-cards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+  }
 }
 @media (max-width: 768px) {
   main .layihe-section {
@@ -935,19 +956,12 @@ footer {
     max-width: calc((100% / 2) - 20px);
     height: 250px;
   }
-  main .xidmetler-section .xidmetler-content .xidmetler-boxes .box {
-    width: calc((100% / 2) - 60px);
-  }
-  main .emekdaslar-section .emekdaslar-content .emekdaslar-cards .card {
-    width: calc((100% / 2) - 50px);
-  }
-  main
-    .emekdaslar-section
-    .emekdaslar-content
-    .emekdaslar-cards
-    .card
-    .description {
-    width: 295px;
+  main .xidmetler-section .xidmetler-content .xidmetler-boxes {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
   }
 }
 
@@ -955,10 +969,12 @@ footer {
   .elaqe-content {
     flex-direction: column;
     gap: 48px;
+    align-items: center;
   }
 
   .elaqe-left {
     flex: unset;
+    align-items: center;
   }
 
   .form-row {
@@ -973,6 +989,19 @@ footer {
     width: 100%;
     justify-content: center;
   }
+  main .xidmetler-section .xidmetler-content .xidmetler-boxes .box {
+    width: calc((100% / 2) - 60px);
+  }
+}
+
+@media (max-width: 768px) {
+  .elaqe-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+  }
 }
 
 @media (max-width: 480px) {
@@ -982,5 +1011,20 @@ footer {
 
   .elaqe-title {
     font-size: 32px;
+  }
+}
+
+@media (max-width: 1045px) {
+  .footer-content .cols {
+    gap: 80px;
+  }
+}
+@media (max-width: 850px) {
+  .footer-content .cols {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
   }
 }
